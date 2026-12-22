@@ -1,0 +1,36 @@
+{
+  "records": [
+    {
+      "order_ref": "sample-order_ref",
+      "items": "sample-items",
+      "ready_at": "2026-12-23",
+      "collected": "sample-collected",
+      "ready_on_time": 10,
+      "expiry_risk": 10,
+      "repeat_due": 10,
+      "notes": "prescription order review 3 items, watch expiring stock"
+    },
+    {
+      "order_ref": "sample-2",
+      "items": "sample-items",
+      "ready_at": "2026-12-23",
+      "collected": "sample-collected",
+      "ready_on_time": 10,
+      "expiry_risk": 10,
+      "repeat_due": 10,
+      "notes": "prescription order review 3 items, watch expiring stock"
+    }
+  ],
+  "compare_records": [
+    {
+      "order_ref": "sample-order_ref",
+      "items": "sample-items",
+      "ready_at": "2026-12-23",
+      "collected": "sample-collected",
+      "ready_on_time": 10,
+      "expiry_risk": 10,
+      "repeat_due": 10,
+      "notes": "prescription order review 3 items, watch expiring stock"
+    }
+  ]
+}

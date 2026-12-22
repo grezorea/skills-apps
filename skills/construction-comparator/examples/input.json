@@ -1,0 +1,36 @@
+{
+  "records": [
+    {
+      "task": "sample-task",
+      "site": "sample-site",
+      "due": "2026-12-23",
+      "owner": "sample-owner",
+      "schedule_variance": 10,
+      "cost_variance": 10,
+      "snags_open": 10,
+      "notes": "site task review 3 items, watch permit missing"
+    },
+    {
+      "task": "sample-2",
+      "site": "sample-site",
+      "due": "2026-12-23",
+      "owner": "sample-owner",
+      "schedule_variance": 10,
+      "cost_variance": 10,
+      "snags_open": 10,
+      "notes": "site task review 3 items, watch permit missing"
+    }
+  ],
+  "compare_records": [
+    {
+      "task": "sample-task",
+      "site": "sample-site",
+      "due": "2026-12-23",
+      "owner": "sample-owner",
+      "schedule_variance": 10,
+      "cost_variance": 10,
+      "snags_open": 10,
+      "notes": "site task review 3 items, watch permit missing"
+    }
+  ]
+}

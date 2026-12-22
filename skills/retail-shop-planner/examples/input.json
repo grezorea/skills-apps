@@ -1,0 +1,36 @@
+{
+  "records": [
+    {
+      "sku": "sample-sku",
+      "category": "sample-category",
+      "stock": "sample-stock",
+      "price": "sample-price",
+      "sell_through": 10,
+      "stock_cover_days": 10,
+      "margin": 10,
+      "notes": "product line review 3 items, watch dead stock"
+    },
+    {
+      "sku": "sample-2",
+      "category": "sample-category",
+      "stock": "sample-stock",
+      "price": "sample-price",
+      "sell_through": 10,
+      "stock_cover_days": 10,
+      "margin": 10,
+      "notes": "product line review 3 items, watch dead stock"
+    }
+  ],
+  "compare_records": [
+    {
+      "sku": "sample-sku",
+      "category": "sample-category",
+      "stock": "sample-stock",
+      "price": "sample-price",
+      "sell_through": 10,
+      "stock_cover_days": 10,
+      "margin": 10,
+      "notes": "product line review 3 items, watch dead stock"
+    }
+  ]
+}

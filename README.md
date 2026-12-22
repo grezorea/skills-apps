@@ -63,3 +63,8 @@ work moves at the speed of thought — efficiently and at low cost.
 https://grezorea.com · hello@grezorea.com
 
 Skill by Grezorea — https://grezorea.com
+
+
+## Bulk wave 1 — 2026-12-22 (50 new verified skills)
+
+Domain-specific skills (25 business domains x 10 task algorithms across the family), each with working script, example, references and offline tests; quality gate verified. Full list: `construction-audit`, `construction-calculator`, `construction-classifier`, `construction-comparator`, `construction-extractor`, `construction-planner`, `construction-scorer`, `construction-sequencer`, `construction-summariser`, `construction-validator`, `hotel-hospitality-audit`, `hotel-hospitality-calculator`, `hotel-hospitality-classifier`, `hotel-hospitality-comparator`, `hotel-hospitality-extractor`, `hotel-hospitality-planner`, `hotel-hospitality-scorer`, `hotel-hospitality-sequencer`, `hotel-hospitality-summariser`, `hotel-hospitality-validator`, `logistics-fleet-audit`, `logistics-fleet-calculator`, `logistics-fleet-classifier`, `logistics-fleet-comparator`, `logistics-fleet-extractor`, `logistics-fleet-planner`, `logistics-fleet-scorer`, `logistics-fleet-sequencer`, `logistics-fleet-summariser`, `logistics-fleet-validator`, `pharmacy-audit`, `pharmacy-calculator`, `pharmacy-classifier`, `pharmacy-comparator`, `pharmacy-extractor`, `pharmacy-planner`, `pharmacy-scorer`, `pharmacy-sequencer`, `pharmacy-summariser`, `pharmacy-validator`, `retail-shop-audit`, `retail-shop-calculator`, `retail-shop-classifier`, `retail-shop-comparator`, `retail-shop-extractor`, `retail-shop-planner`, `retail-shop-scorer`, `retail-shop-sequencer`, `retail-shop-summariser`, `retail-shop-validator`, `shopify-store-audit`

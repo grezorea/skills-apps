@@ -1,0 +1,36 @@
+{
+  "records": [
+    {
+      "booking_ref": "sample-booking_ref",
+      "room_type": "sample-room_type",
+      "check_in": "sample-check_in",
+      "nights": "sample-nights",
+      "occupancy": 10,
+      "adr": 10,
+      "cancellation_rate": 10,
+      "notes": "guest stay review 3 items, watch overbooking"
+    },
+    {
+      "booking_ref": "sample-2",
+      "room_type": "sample-room_type",
+      "check_in": "sample-check_in",
+      "nights": "sample-nights",
+      "occupancy": 10,
+      "adr": 10,
+      "cancellation_rate": 10,
+      "notes": "guest stay review 3 items, watch overbooking"
+    }
+  ],
+  "compare_records": [
+    {
+      "booking_ref": "sample-booking_ref",
+      "room_type": "sample-room_type",
+      "check_in": "sample-check_in",
+      "nights": "sample-nights",
+      "occupancy": 10,
+      "adr": 10,
+      "cancellation_rate": 10,
+      "notes": "guest stay review 3 items, watch overbooking"
+    }
+  ]
+}

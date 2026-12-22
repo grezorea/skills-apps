@@ -1,0 +1,36 @@
+{
+  "records": [
+    {
+      "shipment_id": "sample-shipment_id",
+      "origin": "sample-origin",
+      "destination": "sample-destination",
+      "eta": "sample-eta",
+      "on_time_rate": 10,
+      "cost_per_km": 10,
+      "damage_claims": 10,
+      "notes": "shipment review 3 items, watch delayed eta"
+    },
+    {
+      "shipment_id": "sample-2",
+      "origin": "sample-origin",
+      "destination": "sample-destination",
+      "eta": "sample-eta",
+      "on_time_rate": 10,
+      "cost_per_km": 10,
+      "damage_claims": 10,
+      "notes": "shipment review 3 items, watch delayed eta"
+    }
+  ],
+  "compare_records": [
+    {
+      "shipment_id": "sample-shipment_id",
+      "origin": "sample-origin",
+      "destination": "sample-destination",
+      "eta": "sample-eta",
+      "on_time_rate": 10,
+      "cost_per_km": 10,
+      "damage_claims": 10,
+      "notes": "shipment review 3 items, watch delayed eta"
+    }
+  ]
+}
