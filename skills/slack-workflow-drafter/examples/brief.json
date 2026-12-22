@@ -1,0 +1,14 @@
+{
+  "channel": "#team-updates",
+  "purpose": "Weekly demo reminder",
+  "audience": "Product and engineering team",
+  "owner": "Huraiz",
+  "approver": "Huraiz",
+  "trigger": {"type": "schedule", "detail": "Fridays 15:00 PKT"},
+  "message": "Demo time at 4:00 PM PKT today. Please add your demo link in this thread by 3:30 PM so we can run in order. Questions in thread, please.",
+  "steps": [
+    "Post the reminder in #team-updates",
+    "Team members reply in thread with demo links",
+    "Owner posts the running order 15 minutes before"
+  ]
+}

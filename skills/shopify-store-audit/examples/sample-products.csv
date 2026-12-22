@@ -1,0 +1,3 @@
+Handle,Title,Body (HTML),Vendor,Tags,Status,Variant SKU,Variant Price,Variant Inventory Qty,Image Src,SEO Title,SEO Description
+blue-widget,Blue Widget,"<p>A sturdy blue widget for everyday use at home or in the workshop, with a two year warranty and free returns within thirty days of delivery.</p>",Acme,widget;blue,active,WID-BLU-1,24.99,40,https://example.com/blue-widget.jpg,Blue Widget - Acme,Buy the sturdy Blue Widget with two year warranty and free returns.
+mystery-item,Mystery Item,,Acme,,draft,,0,-2,,,
