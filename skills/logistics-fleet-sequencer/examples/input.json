@@ -1,36 +1,63 @@
 {
   "records": [
     {
-      "shipment_id": "sample-shipment_id",
-      "origin": "sample-origin",
-      "destination": "sample-destination",
-      "eta": "sample-eta",
-      "on_time_rate": 10,
-      "cost_per_km": 10,
-      "damage_claims": 10,
-      "notes": "shipment review 3 items, watch delayed eta"
+      "shipment_id": "SHP-1001",
+      "origin": "karachi-port",
+      "destination": "lahore-depot",
+      "eta": "2027-01-08",
+      "status": "in-transit",
+      "days_late": 0,
+      "on_time_rate": 0.97,
+      "cost_per_km": 1.4,
+      "damage_claims": 0,
+      "notes": "sealed load, tracking live"
     },
     {
-      "shipment_id": "sample-2",
-      "origin": "sample-origin",
-      "destination": "sample-destination",
-      "eta": "sample-eta",
-      "on_time_rate": 10,
-      "cost_per_km": 10,
-      "damage_claims": 10,
-      "notes": "shipment review 3 items, watch delayed eta"
+      "shipment_id": "SHP-1002",
+      "origin": "faisalabad",
+      "destination": "multan",
+      "eta": "2027-01-09",
+      "status": "out-for-delivery",
+      "days_late": 1,
+      "on_time_rate": 0.91,
+      "cost_per_km": 3.1,
+      "damage_claims": 1,
+      "notes": "customer advised of new window"
+    },
+    {
+      "shipment_id": "SHP-1003",
+      "origin": "karachi-port",
+      "destination": "islamabad",
+      "eta": "2026-12-27",
+      "status": "delivered",
+      "pod": "missing",
+      "days_late": 4,
+      "on_time_rate": 0.78,
+      "cost_per_km": 6.2,
+      "damage_claims": 5,
+      "notes": "delayed eta and missing pod on this lane"
     }
   ],
   "compare_records": [
     {
-      "shipment_id": "sample-shipment_id",
-      "origin": "sample-origin",
-      "destination": "sample-destination",
-      "eta": "sample-eta",
-      "on_time_rate": 10,
-      "cost_per_km": 10,
-      "damage_claims": 10,
-      "notes": "shipment review 3 items, watch delayed eta"
+      "shipment_id": "SHP-1001",
+      "origin": "karachi-port",
+      "destination": "lahore-depot",
+      "eta": "2027-01-08",
+      "status": "in-transit",
+      "on_time_rate": 0.97,
+      "cost_per_km": 1.4,
+      "damage_claims": 0
+    },
+    {
+      "shipment_id": "SHP-1004",
+      "origin": "gujranwala",
+      "destination": "peshawar",
+      "eta": "2027-01-11",
+      "status": "booked",
+      "on_time_rate": 0.96,
+      "cost_per_km": 1.8,
+      "damage_claims": 0
     }
   ]
 }

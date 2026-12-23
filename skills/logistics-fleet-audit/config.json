@@ -1,0 +1,33 @@
+{
+  "skill": "logistics-fleet-audit",
+  "domain": "logistics and fleet",
+  "algorithm": "audit",
+  "thresholds": {
+    "on_time_watch": 0.95,
+    "on_time_breach": 0.85,
+    "cost_per_km_watch": 2.5,
+    "cost_per_km_breach": 5.0,
+    "damage_watch": 1,
+    "damage_breach": 3
+  },
+  "weights": {
+    "completeness": 40,
+    "metrics": 35,
+    "risk": 25
+  },
+  "required": [
+    "shipment_id",
+    "origin",
+    "destination",
+    "eta"
+  ],
+  "metrics": [
+    "on_time_rate",
+    "cost_per_km",
+    "damage_claims"
+  ],
+  "risks": [
+    "delayed eta",
+    "missing pod"
+  ]
+}

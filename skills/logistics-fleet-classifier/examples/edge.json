@@ -1,0 +1,49 @@
+{
+  "records": [
+    {
+      "shipment_id": "SHP-EDGE",
+      "origin": "depot",
+      "destination": "depot",
+      "eta": "whenever",
+      "status": "somewhere",
+      "on_time_rate": "mostly",
+      "cost_per_km": null,
+      "damage_claims": [],
+      "notes": "vague fleet export"
+    },
+    {
+      "origin": "karachi-port",
+      "destination": "quetta",
+      "eta": "2026-12-15",
+      "status": "delivered",
+      "days_late": 9,
+      "on_time_rate": 0.6,
+      "cost_per_km": 9.5,
+      "damage_claims": 8
+    },
+    "not-an-object",
+    {
+      "shipment_id": "SHP-1001",
+      "origin": "karachi-port",
+      "destination": "lahore-depot",
+      "eta": "2027-01-08",
+      "status": "delivered",
+      "pod": "signed",
+      "on_time_rate": 0.97,
+      "cost_per_km": 1.4,
+      "damage_claims": 0
+    },
+    {
+      "shipment_id": "SHP-1001",
+      "origin": "karachi-port",
+      "destination": "lahore-depot",
+      "eta": "2027-01-08",
+      "status": "delivered",
+      "pod": "signed",
+      "on_time_rate": 0.97,
+      "cost_per_km": 1.4,
+      "damage_claims": 0
+    }
+  ],
+  "compare_records": []
+}
