@@ -1,0 +1,46 @@
+{
+  "records": [
+    {
+      "booking_ref": "BK-EDGE",
+      "room_type": "penthouse-ish",
+      "check_in": "soon",
+      "nights": "a few",
+      "status": "maybe",
+      "occupancy": "full",
+      "adr": null,
+      "cancellation_rate": [],
+      "notes": "vague channel export"
+    },
+    {
+      "room_type": "double",
+      "check_in": "2026-12-20",
+      "nights": 0,
+      "status": "confirmed",
+      "occupancy": 1.2,
+      "adr": -50,
+      "cancellation_rate": 0.5
+    },
+    "not-an-object",
+    {
+      "booking_ref": "BK-1001",
+      "room_type": "double",
+      "check_in": "2027-01-10",
+      "nights": 2,
+      "status": "checked-out",
+      "occupancy": 0.7,
+      "adr": 145,
+      "cancellation_rate": 0.02
+    },
+    {
+      "booking_ref": "BK-1001",
+      "room_type": "double",
+      "check_in": "2027-01-10",
+      "nights": 2,
+      "status": "checked-out",
+      "occupancy": 0.7,
+      "adr": 145,
+      "cancellation_rate": 0.02
+    }
+  ],
+  "compare_records": []
+}

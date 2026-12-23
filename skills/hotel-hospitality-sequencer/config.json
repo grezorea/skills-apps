@@ -1,0 +1,32 @@
+{
+  "skill": "hotel-hospitality-sequencer",
+  "domain": "hotel and hospitality",
+  "algorithm": "sequence",
+  "thresholds": {
+    "occupancy_ceiling": 1.0,
+    "occupancy_floor": 0.4,
+    "cancellation_watch": 0.1,
+    "cancellation_breach": 0.25,
+    "nights_max_sane": 90
+  },
+  "weights": {
+    "completeness": 25,
+    "metrics": 25,
+    "risk": 50
+  },
+  "required": [
+    "booking_ref",
+    "room_type",
+    "check_in",
+    "nights"
+  ],
+  "metrics": [
+    "occupancy",
+    "adr",
+    "cancellation_rate"
+  ],
+  "risks": [
+    "overbooking",
+    "special request missed"
+  ]
+}

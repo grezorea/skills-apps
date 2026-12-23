@@ -1,36 +1,62 @@
 {
   "records": [
     {
-      "booking_ref": "sample-booking_ref",
-      "room_type": "sample-room_type",
-      "check_in": "sample-check_in",
-      "nights": "sample-nights",
-      "occupancy": 10,
-      "adr": 10,
-      "cancellation_rate": 10,
-      "notes": "guest stay review 3 items, watch overbooking"
+      "booking_ref": "BK-1001",
+      "room_type": "double",
+      "check_in": "2027-01-10",
+      "nights": 2,
+      "status": "confirmed",
+      "occupancy": 0.72,
+      "adr": 145,
+      "cancellation_rate": 0.04,
+      "special_requests": "high floor",
+      "request_ack": "acknowledged",
+      "notes": "returning guest, late arrival noted"
     },
     {
-      "booking_ref": "sample-2",
-      "room_type": "sample-room_type",
-      "check_in": "sample-check_in",
-      "nights": "sample-nights",
-      "occupancy": 10,
-      "adr": 10,
-      "cancellation_rate": 10,
-      "notes": "guest stay review 3 items, watch overbooking"
+      "booking_ref": "BK-1002",
+      "room_type": "family",
+      "check_in": "2027-01-12",
+      "nights": 3,
+      "status": "confirmed",
+      "occupancy": 0.35,
+      "adr": 180,
+      "cancellation_rate": 0.15,
+      "notes": "weekday demand soft"
+    },
+    {
+      "booking_ref": "BK-1003",
+      "room_type": "suite",
+      "check_in": "2026-12-31",
+      "nights": 1,
+      "status": "confirmed",
+      "occupancy": 1.08,
+      "adr": 0,
+      "cancellation_rate": 0.31,
+      "special_requests": "cot and early check-in",
+      "notes": "overbooking on new year night, special request missed risk"
     }
   ],
   "compare_records": [
     {
-      "booking_ref": "sample-booking_ref",
-      "room_type": "sample-room_type",
-      "check_in": "sample-check_in",
-      "nights": "sample-nights",
-      "occupancy": 10,
-      "adr": 10,
-      "cancellation_rate": 10,
-      "notes": "guest stay review 3 items, watch overbooking"
+      "booking_ref": "BK-1001",
+      "room_type": "double",
+      "check_in": "2027-01-10",
+      "nights": 2,
+      "status": "confirmed",
+      "occupancy": 0.72,
+      "adr": 145,
+      "cancellation_rate": 0.04
+    },
+    {
+      "booking_ref": "BK-1004",
+      "room_type": "twin",
+      "check_in": "2027-01-15",
+      "nights": 4,
+      "status": "confirmed",
+      "occupancy": 0.68,
+      "adr": 120,
+      "cancellation_rate": 0.03
     }
   ]
 }
