@@ -1,0 +1,33 @@
+{
+  "skill": "construction-summariser",
+  "domain": "construction contractor",
+  "algorithm": "summarise",
+  "thresholds": {
+    "schedule_watch_days": 3,
+    "schedule_breach_days": 10,
+    "cost_variance_watch": 0.05,
+    "cost_variance_breach": 0.15,
+    "snags_watch": 5,
+    "snags_breach": 20
+  },
+  "weights": {
+    "completeness": 35,
+    "metrics": 45,
+    "risk": 20
+  },
+  "required": [
+    "task",
+    "site",
+    "due",
+    "owner"
+  ],
+  "metrics": [
+    "schedule_variance",
+    "cost_variance",
+    "snags_open"
+  ],
+  "risks": [
+    "permit missing",
+    "material delay"
+  ]
+}

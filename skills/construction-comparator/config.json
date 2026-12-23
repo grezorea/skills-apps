@@ -1,0 +1,33 @@
+{
+  "skill": "construction-comparator",
+  "domain": "construction contractor",
+  "algorithm": "compare",
+  "thresholds": {
+    "schedule_watch_days": 3,
+    "schedule_breach_days": 10,
+    "cost_variance_watch": 0.05,
+    "cost_variance_breach": 0.15,
+    "snags_watch": 5,
+    "snags_breach": 20
+  },
+  "weights": {
+    "completeness": 40,
+    "metrics": 40,
+    "risk": 20
+  },
+  "required": [
+    "task",
+    "site",
+    "due",
+    "owner"
+  ],
+  "metrics": [
+    "schedule_variance",
+    "cost_variance",
+    "snags_open"
+  ],
+  "risks": [
+    "permit missing",
+    "material delay"
+  ]
+}

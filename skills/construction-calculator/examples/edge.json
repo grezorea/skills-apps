@@ -1,0 +1,50 @@
+{
+  "records": [
+    {
+      "task": "mystery-task",
+      "site": "",
+      "due": "next week",
+      "owner": "",
+      "status": "nearly-done",
+      "permit": "probably",
+      "schedule_variance": "ages",
+      "cost_variance": null,
+      "snags_open": [],
+      "notes": "vague site export"
+    },
+    {
+      "site": "riverside",
+      "due": "2026-12-01",
+      "owner": "site-manager",
+      "status": "complete",
+      "permit": "approved",
+      "schedule_variance": 20,
+      "cost_variance": 0.4,
+      "snags_open": 30
+    },
+    "not-an-object",
+    {
+      "task": "foundations-block-a",
+      "site": "riverside",
+      "due": "2027-01-15",
+      "owner": "site-manager",
+      "status": "complete",
+      "permit": "approved",
+      "schedule_variance": 0,
+      "cost_variance": 0.0,
+      "snags_open": 0
+    },
+    {
+      "task": "foundations-block-a",
+      "site": "riverside",
+      "due": "2027-01-15",
+      "owner": "site-manager",
+      "status": "complete",
+      "permit": "approved",
+      "schedule_variance": 0,
+      "cost_variance": 0.0,
+      "snags_open": 0
+    }
+  ],
+  "compare_records": []
+}

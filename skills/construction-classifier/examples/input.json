@@ -1,36 +1,64 @@
 {
   "records": [
     {
-      "task": "sample-task",
-      "site": "sample-site",
-      "due": "2026-12-23",
-      "owner": "sample-owner",
-      "schedule_variance": 10,
-      "cost_variance": 10,
-      "snags_open": 10,
-      "notes": "site task review 3 items, watch permit missing"
+      "task": "foundations-block-a",
+      "site": "riverside",
+      "due": "2027-01-15",
+      "owner": "site-manager",
+      "status": "in-progress",
+      "permit": "approved",
+      "schedule_variance": 1,
+      "cost_variance": 0.02,
+      "snags_open": 2,
+      "notes": "pour complete, curing on programme"
     },
     {
-      "task": "sample-2",
-      "site": "sample-site",
-      "due": "2026-12-23",
-      "owner": "sample-owner",
-      "schedule_variance": 10,
-      "cost_variance": 10,
-      "snags_open": 10,
-      "notes": "site task review 3 items, watch permit missing"
+      "task": "steel-frame-level-2",
+      "site": "riverside",
+      "due": "2027-01-20",
+      "owner": "structural-lead",
+      "status": "in-progress",
+      "permit": "approved",
+      "schedule_variance": 6,
+      "cost_variance": 0.08,
+      "snags_open": 8,
+      "notes": "crane shared with adjacent plot"
+    },
+    {
+      "task": "roof-plant-install",
+      "site": "northgate",
+      "due": "2026-12-28",
+      "owner": "mep-lead",
+      "status": "in-progress",
+      "permit": "missing",
+      "schedule_variance": 14,
+      "cost_variance": 0.22,
+      "snags_open": 24,
+      "notes": "permit missing and material delay on plant units"
     }
   ],
   "compare_records": [
     {
-      "task": "sample-task",
-      "site": "sample-site",
-      "due": "2026-12-23",
-      "owner": "sample-owner",
-      "schedule_variance": 10,
-      "cost_variance": 10,
-      "snags_open": 10,
-      "notes": "site task review 3 items, watch permit missing"
+      "task": "foundations-block-a",
+      "site": "riverside",
+      "due": "2027-01-15",
+      "owner": "site-manager",
+      "status": "in-progress",
+      "permit": "approved",
+      "schedule_variance": 1,
+      "cost_variance": 0.02,
+      "snags_open": 2
+    },
+    {
+      "task": "cladding-east",
+      "site": "northgate",
+      "due": "2027-02-01",
+      "owner": "facade-lead",
+      "status": "not-started",
+      "permit": "pending",
+      "schedule_variance": 0,
+      "cost_variance": 0.0,
+      "snags_open": 0
     }
   ]
 }

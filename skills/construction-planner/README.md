@@ -1,7 +1,60 @@
 # Construction Contractor Planner
 
-Build a dated action plan from records for a construction contractor (site task records: task, site, due, owner), tracking schedule_variance, cost_variance, snags_open and watching permit missing / material delay. Use when a construction contractor team needs this planner done from exported records. Offline, approval-gated, never invents missing data.
+Build a prioritised action plan from records for a construction contractor, from exported site task
+records. Site work is permit-gated and sequence-bound: starting without an approved permit or closing with open snags converts programme slip into rework and liability. Output: severity-ordered steps with owner placeholder and approval gate, with reasons a human can audit.
 
-Run: `python3 scripts/tool.py examples/input.json` · Tests: `python3 -m unittest discover -s tests`
+## Purpose
+Turn a raw site task export into a decision-ready plan without
+inventing data: completeness, construction contractor domain rules and risk phrases
+(permit missing; material delay) are checked explicitly, and anything missing is
+reported as missing.
 
-Provenance: original Grezorea, clean-room. Non-commercial use and distribution only — do not sell this skill or work derived from it. Attribution required: **Grezorea** (https://grezorea.com). Original Grezorea implementation, clean-room; no third-party code copied.
+## Inputs
+JSON file: a list of records, or `{"records": [...],
+"compare_records": [...]}` (compare set used by the comparator).
+Required per record: `task`, `site`, `due`, `owner`.
+Metrics read when present: `schedule_variance`, `cost_variance`, `snags_open`.
+Optional: `notes` (free text), `owner`. See `references/field-guide.md`.
+
+## Run
+```bash
+python3 scripts/tool.py examples/input.json
+python3 scripts/tool.py examples/edge.json --out result.json
+python3 -m unittest discover -s tests -v
+```
+
+## Output
+Structured JSON: skill/domain/entity, records_in, the plan result with
+per-record reasons, duplicate `task` keys where relevant, and the
+guardrails. Exit code 2 with a clear error on invalid JSON/shape.
+
+## Domain checks
+- `due_format` — due must be YYYY-MM-DD so the programme sorts by urgency
+- `status_vocabulary` — status must be not-started/in-progress/blocked/complete/handed-over
+- `permit_gate` — in-progress work whose permit is missing or pending is blocked, not merely late
+- `schedule_variance_band` — days behind programme beyond breach means successors must be re-sequenced
+- `cost_variance_band` — cost overrun beyond breach means the valuation no longer covers the work
+- `snags_band` — open snags beyond breach means handover quality is not credible
+- `complete_with_snags` — complete/handed-over with snags still open is a contradiction to resolve
+- `blocked_without_reason` — blocked status without a recorded blocker reason cannot be escalated
+
+## Example
+`examples/input.json` holds three realistic site task records (clean,
+watch and blocked) plus a compare set; `examples/edge.json` holds missing
+fields, wrong types, an unknown vocabulary value, a non-object row and a
+duplicate key. Run both before trusting the skill on real data.
+
+## Limitations
+- Rules encode common construction contractor practice, not your firm's policy:
+  tune `config.json` thresholds and re-run tests before production use.
+- Risk-phrase detection is literal text matching, not judgement.
+- It never sends, publishes, charges or messages; approval stays human.
+
+## Layout
+`SKILL.md` (agent instructions), `scripts/tool.py` (CLI),
+`scripts/domain.py` (construction contractor rule pack), `scripts/engine.py`
+(plan logic), `references/` (method + field guide), `examples/`
+(normal + edge), `tests/` (normal/edge/invalid), `config.json` (thresholds).
+
+## License
+Non-commercial use and distribution only — do not sell this skill or work derived from it. Attribution required: **Grezorea** (https://grezorea.com). Original Grezorea implementation, clean-room; no third-party code copied.

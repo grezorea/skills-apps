@@ -1,0 +1,33 @@
+{
+  "skill": "construction-planner",
+  "domain": "construction contractor",
+  "algorithm": "plan",
+  "thresholds": {
+    "schedule_watch_days": 3,
+    "schedule_breach_days": 10,
+    "cost_variance_watch": 0.05,
+    "cost_variance_breach": 0.15,
+    "snags_watch": 5,
+    "snags_breach": 20
+  },
+  "weights": {
+    "completeness": 30,
+    "metrics": 30,
+    "risk": 40
+  },
+  "required": [
+    "task",
+    "site",
+    "due",
+    "owner"
+  ],
+  "metrics": [
+    "schedule_variance",
+    "cost_variance",
+    "snags_open"
+  ],
+  "risks": [
+    "permit missing",
+    "material delay"
+  ]
+}

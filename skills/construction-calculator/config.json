@@ -1,0 +1,33 @@
+{
+  "skill": "construction-calculator",
+  "domain": "construction contractor",
+  "algorithm": "calculate",
+  "thresholds": {
+    "schedule_watch_days": 3,
+    "schedule_breach_days": 10,
+    "cost_variance_watch": 0.05,
+    "cost_variance_breach": 0.15,
+    "snags_watch": 5,
+    "snags_breach": 20
+  },
+  "weights": {
+    "completeness": 20,
+    "metrics": 70,
+    "risk": 10
+  },
+  "required": [
+    "task",
+    "site",
+    "due",
+    "owner"
+  ],
+  "metrics": [
+    "schedule_variance",
+    "cost_variance",
+    "snags_open"
+  ],
+  "risks": [
+    "permit missing",
+    "material delay"
+  ]
+}
