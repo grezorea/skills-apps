@@ -1,0 +1,44 @@
+{
+  "records": [
+    {
+      "order_ref": "RX-EDGE",
+      "items": "some",
+      "ready_at": "later",
+      "collected": "probably",
+      "ready_on_time": "fast",
+      "expiry_risk": null,
+      "repeat_due": [],
+      "notes": "vague dispensing export"
+    },
+    {
+      "items": 0,
+      "ready_at": "2026-12-10",
+      "collected": "waiting",
+      "days_waiting": 20,
+      "controlled": "yes",
+      "ready_on_time": 0.5,
+      "expiry_risk": 40,
+      "repeat_due": 60
+    },
+    "not-an-object",
+    {
+      "order_ref": "RX-1001",
+      "items": 3,
+      "ready_at": "2027-01-05",
+      "collected": "yes",
+      "ready_on_time": 0.98,
+      "expiry_risk": 1,
+      "repeat_due": 2
+    },
+    {
+      "order_ref": "RX-1001",
+      "items": 3,
+      "ready_at": "2027-01-05",
+      "collected": "yes",
+      "ready_on_time": 0.98,
+      "expiry_risk": 1,
+      "repeat_due": 2
+    }
+  ],
+  "compare_records": []
+}

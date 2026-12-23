@@ -1,36 +1,59 @@
 {
   "records": [
     {
-      "order_ref": "sample-order_ref",
-      "items": "sample-items",
-      "ready_at": "2026-12-23",
-      "collected": "sample-collected",
-      "ready_on_time": 10,
-      "expiry_risk": 10,
-      "repeat_due": 10,
-      "notes": "prescription order review 3 items, watch expiring stock"
+      "order_ref": "RX-1001",
+      "items": 3,
+      "ready_at": "2027-01-05",
+      "collected": "yes",
+      "days_waiting": 0,
+      "ready_on_time": 0.98,
+      "expiry_risk": 1,
+      "repeat_due": 2,
+      "notes": "repeat dispensed on time"
     },
     {
-      "order_ref": "sample-2",
-      "items": "sample-items",
-      "ready_at": "2026-12-23",
-      "collected": "sample-collected",
-      "ready_on_time": 10,
-      "expiry_risk": 10,
-      "repeat_due": 10,
-      "notes": "prescription order review 3 items, watch expiring stock"
+      "order_ref": "RX-1002",
+      "items": 2,
+      "ready_at": "2027-01-06",
+      "collected": "waiting",
+      "days_waiting": 5,
+      "ready_on_time": 0.91,
+      "expiry_risk": 8,
+      "repeat_due": 14,
+      "notes": "patient texted twice"
+    },
+    {
+      "order_ref": "RX-1003",
+      "items": 1,
+      "ready_at": "2026-12-20",
+      "collected": "waiting",
+      "days_waiting": 12,
+      "controlled": "yes",
+      "ready_on_time": 0.79,
+      "expiry_risk": 26,
+      "repeat_due": 41,
+      "notes": "expiring stock on shelf, uncollected order ageing"
     }
   ],
   "compare_records": [
     {
-      "order_ref": "sample-order_ref",
-      "items": "sample-items",
-      "ready_at": "2026-12-23",
-      "collected": "sample-collected",
-      "ready_on_time": 10,
-      "expiry_risk": 10,
-      "repeat_due": 10,
-      "notes": "prescription order review 3 items, watch expiring stock"
+      "order_ref": "RX-1001",
+      "items": 3,
+      "ready_at": "2027-01-05",
+      "collected": "yes",
+      "ready_on_time": 0.98,
+      "expiry_risk": 1,
+      "repeat_due": 2
+    },
+    {
+      "order_ref": "RX-1004",
+      "items": 4,
+      "ready_at": "2027-01-07",
+      "collected": "waiting",
+      "days_waiting": 1,
+      "ready_on_time": 0.97,
+      "expiry_risk": 0,
+      "repeat_due": 3
     }
   ]
 }

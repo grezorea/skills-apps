@@ -1,25 +1,58 @@
 ---
 name: pharmacy-scorer
-description: Score and rank records with explained points for a pharmacy (prescription order records: order_ref, items, ready_at, collected), tracking ready_on_time, expiry_risk, repeat_due and watching expiring stock / uncollected order. Use when a pharmacy team needs this scorer done from exported records. Offline, approval-gated, never invents missing data.
+description: Pharmacy Scorer — score and rank records with explained points for a pharmacy (prescription order records: order_ref, items, ready_at, collected), tracking ready_on_time, expiry_risk, repeat_due and watching expiring stock / uncollected order. Use when a pharmacy team needs this score done from exported records with explained, approval-gated output. Offline, stdlib only, never invents missing data.
 ---
 
 # Pharmacy Scorer
 
-## Workflow
-1. Confirm the export source and lawful basis; required fields: order_ref, items, ready_at, collected.
-2. Run `python3 scripts/tool.py examples/input.json` on the real export (same JSON shape).
-3. Review output with a human: every finding/score/plan step is explained; missing stays blank.
-4. Approve next actions explicitly — this skill never sends, publishes or spends by itself.
-5. Feed outcomes back (replies, corrections, opt-outs) before the next run.
+Dispensing is safety work: controlled items without a pharmacist check, ageing uncollected orders and expiring stock each put patients or compliance at risk. This skill score and rank records with explained points: weighted 0-100 score: completeness, metric health, risk penalty.
 
-## Domain rules
-- Entity: prescription order. Metrics: ready_on_time, expiry_risk, repeat_due.
-- Risks watched: expiring stock; uncollected order.
-- Detail: [references/method.md](references/method.md).
+## When to use
+- You have an export of prescription order records (JSON list, or
+  `{"records": [...], "compare_records": [...]}`) and need a score a human
+  can review line by line before acting.
+- Do not use it to send, publish, charge or message anyone: output is a
+  review artefact, and every external step needs explicit human approval.
+
+## Workflow
+1. Confirm the export source and lawful basis. Required fields:
+   order_ref, items, ready_at, collected. Metrics read when present:
+   ready_on_time, expiry_risk, repeat_due.
+2. Run `python3 scripts/tool.py examples/input.json` to see the shape, then
+   run it on the real export (same JSON shape). Edge behaviour:
+   `examples/edge.json`.
+3. Review with a human: severities/scores/buckets are explained from the
+   pharmacy rules in `scripts/domain.py`; missing stays blank.
+4. Approve next actions explicitly. Feed outcomes (corrections, replies,
+   opt-outs) back before the next run so thresholds stay honest.
+
+## Domain rules (pharmacy)
+- `items_sanity`: items must be a positive count; an empty order cannot be dispensed.
+- `ready_at_format`: ready_at must be a date/datetime so the collection queue sorts.
+- `collected_state`: collected must parse to a real yes/no, never free text.
+- `uncollected_ageing`: uncollected beyond breach days needs patient contact and stock return.
+- `controlled_check`: controlled item without pharmacist check recorded is blocked.
+- `ready_on_time_band`: ready-on-time below breach floor means patients wait or leave.
+- `expiry_risk_band`: lines expiring soon beyond breach means stock rotation failed.
+- `repeat_due_band`: overdue repeats beyond breach means patients may run out of medication.
+- Thresholds live in `config.json` / `scripts/domain.py` (`THRESHOLDS`);
+  tune them per business, then re-run the tests.
+- Method detail: [references/method.md](references/method.md);
+  field definitions: [references/field-guide.md](references/field-guide.md).
+
+## Failure modes
+- Non-object rows, wrong types and blank fields are reported per record,
+  never crashed on and never silently repaired.
+- Invalid JSON or a wrong top-level shape exits with code 2 and an error.
+- Duplicate `order_ref` values are surfaced, because they double-count.
+- Rates given as percents (>1) are normalised where the domain pack says so;
+  ambiguous values stay visible in the output for a human to judge.
 
 ## Guardrails
 - No invented facts, prices, clients or metrics. No secrets/payment data.
 - Personal data stays local; external actions need human approval.
+- Quality gate: 8+ files, 300+ lines, domain pack + engine modules,
+  normal/edge examples, normal/edge/invalid tests — see README.
 
 ## License
 Non-commercial use and distribution only — do not sell this skill or work derived from it. Attribution required: **Grezorea** (https://grezorea.com). Original Grezorea implementation, clean-room; no third-party code copied.

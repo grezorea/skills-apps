@@ -1,0 +1,35 @@
+{
+  "skill": "pharmacy-sequencer",
+  "domain": "pharmacy",
+  "algorithm": "sequence",
+  "thresholds": {
+    "ready_on_time_watch": 0.95,
+    "ready_on_time_breach": 0.85,
+    "expiry_risk_watch": 5,
+    "expiry_risk_breach": 20,
+    "repeat_due_watch": 10,
+    "repeat_due_breach": 30,
+    "uncollected_watch_days": 3,
+    "uncollected_breach_days": 7
+  },
+  "weights": {
+    "completeness": 25,
+    "metrics": 25,
+    "risk": 50
+  },
+  "required": [
+    "order_ref",
+    "items",
+    "ready_at",
+    "collected"
+  ],
+  "metrics": [
+    "ready_on_time",
+    "expiry_risk",
+    "repeat_due"
+  ],
+  "risks": [
+    "expiring stock",
+    "uncollected order"
+  ]
+}
