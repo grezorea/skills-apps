@@ -1,0 +1,34 @@
+{
+  "skill": "retail-shop-summariser",
+  "domain": "retail shop",
+  "algorithm": "summarise",
+  "thresholds": {
+    "sell_through_watch": 0.3,
+    "sell_through_breach": 0.1,
+    "cover_watch_days": 90,
+    "cover_breach_days": 180,
+    "cover_low_watch_days": 7,
+    "margin_watch": 0.1,
+    "margin_breach": 0.0
+  },
+  "weights": {
+    "completeness": 35,
+    "metrics": 45,
+    "risk": 20
+  },
+  "required": [
+    "sku",
+    "category",
+    "stock",
+    "price"
+  ],
+  "metrics": [
+    "sell_through",
+    "stock_cover_days",
+    "margin"
+  ],
+  "risks": [
+    "dead stock",
+    "price label mismatch"
+  ]
+}

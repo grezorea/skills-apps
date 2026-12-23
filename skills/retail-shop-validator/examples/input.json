@@ -1,36 +1,57 @@
 {
   "records": [
     {
-      "sku": "sample-sku",
-      "category": "sample-category",
-      "stock": "sample-stock",
-      "price": "sample-price",
-      "sell_through": 10,
-      "stock_cover_days": 10,
-      "margin": 10,
-      "notes": "product line review 3 items, watch dead stock"
+      "sku": "SKU-1001",
+      "category": "grocery",
+      "stock": 120,
+      "price": 4.5,
+      "label_price": 4.5,
+      "sell_through": 0.62,
+      "stock_cover_days": 21,
+      "margin": 0.28,
+      "notes": "weekly staple, steady movement"
     },
     {
-      "sku": "sample-2",
-      "category": "sample-category",
-      "stock": "sample-stock",
-      "price": "sample-price",
-      "sell_through": 10,
-      "stock_cover_days": 10,
-      "margin": 10,
-      "notes": "product line review 3 items, watch dead stock"
+      "sku": "SKU-1002",
+      "category": "apparel",
+      "stock": 300,
+      "price": 25,
+      "label_price": 25,
+      "sell_through": 0.18,
+      "stock_cover_days": 120,
+      "margin": 0.06,
+      "notes": "season ending, markdown planned"
+    },
+    {
+      "sku": "SKU-1003",
+      "category": "electronics",
+      "stock": 850,
+      "price": 60,
+      "label_price": 45,
+      "sell_through": 0.04,
+      "stock_cover_days": 260,
+      "margin": -0.08,
+      "notes": "dead stock and price label mismatch found"
     }
   ],
   "compare_records": [
     {
-      "sku": "sample-sku",
-      "category": "sample-category",
-      "stock": "sample-stock",
-      "price": "sample-price",
-      "sell_through": 10,
-      "stock_cover_days": 10,
-      "margin": 10,
-      "notes": "product line review 3 items, watch dead stock"
+      "sku": "SKU-1001",
+      "category": "grocery",
+      "stock": 120,
+      "price": 4.5,
+      "sell_through": 0.62,
+      "stock_cover_days": 21,
+      "margin": 0.28
+    },
+    {
+      "sku": "SKU-1004",
+      "category": "beauty",
+      "stock": 80,
+      "price": 12,
+      "sell_through": 0.55,
+      "stock_cover_days": 30,
+      "margin": 0.35
     }
   ]
 }

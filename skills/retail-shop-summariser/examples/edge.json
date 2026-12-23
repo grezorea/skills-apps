@@ -1,0 +1,42 @@
+{
+  "records": [
+    {
+      "sku": "SKU-EDGE",
+      "category": "misc-stuff",
+      "stock": "lots",
+      "price": "cheap",
+      "sell_through": "slow",
+      "stock_cover_days": null,
+      "margin": [],
+      "notes": "vague till export"
+    },
+    {
+      "category": "toys",
+      "stock": -15,
+      "price": 0,
+      "sell_through": 0.0,
+      "stock_cover_days": 400,
+      "margin": -0.3
+    },
+    "not-an-object",
+    {
+      "sku": "SKU-1001",
+      "category": "grocery",
+      "stock": 120,
+      "price": 4.5,
+      "sell_through": 0.62,
+      "stock_cover_days": 21,
+      "margin": 0.28
+    },
+    {
+      "sku": "SKU-1001",
+      "category": "grocery",
+      "stock": 120,
+      "price": 4.5,
+      "sell_through": 0.62,
+      "stock_cover_days": 21,
+      "margin": 0.28
+    }
+  ],
+  "compare_records": []
+}
